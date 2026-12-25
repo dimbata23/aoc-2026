@@ -5,7 +5,7 @@ import scala.util.Using
 
 /** Reads a whole file, e.g. `readFile("day01/input")`. Paths are relative to the repo root. */
 def readFile(path: String): String =
-  Using.resource(Source.fromFile(path))(_.mkString)
+    Using.resource(Source.fromFile(path))(_.mkString)
 
 def readLines(path: String): Vector[String] =
-  readFile(path).linesIterator.toVector
+    readFile(path).linesIterator.toVector
