@@ -5,3 +5,5 @@
 /aoc
 */input
 */sample_input*
+/.vscode
+.DS_Store
