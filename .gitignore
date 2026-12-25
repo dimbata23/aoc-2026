@@ -1,0 +1,7 @@
+/.scala-build
+/.bsp
+/.metals
+/.bloop
+/aoc
+*/input
+*/sample_input*
