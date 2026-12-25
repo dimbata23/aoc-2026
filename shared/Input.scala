@@ -9,6 +9,3 @@ def readFile(path: String): String =
 
 def readLines(path: String): Vector[String] =
   readFile(path).linesIterator.toVector
-
-def parse2dMap(path: String): Vector[Vector[Char]] =
-  readLines(path).map(_.trim.toVector)
